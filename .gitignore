@@ -1,0 +1,8 @@
+/data/
+/backups/
+/dataBackups/
+*.zip
+*.sqlite*
+*.log
+.env*
+.DS_Store
